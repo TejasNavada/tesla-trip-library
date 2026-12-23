@@ -1,0 +1,60 @@
+{
+  "name": "Tesla Trip Library",
+  "short_name": "Tesla Trips",
+  "description": "30 Tesla-camping road trips from San Jose, with road-following maps, photos, campground notes and ABRP charging validation.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#0f1720",
+  "theme_color": "#0f1720",
+  "lang": "en-US",
+  "categories": ["travel", "navigation", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Trips",
+      "short_name": "Trips",
+      "description": "Browse all 30 itineraries",
+      "url": "./#/"
+    },
+    {
+      "name": "Map view",
+      "short_name": "Map",
+      "description": "Road-following map of every trip",
+      "url": "./#/map"
+    },
+    {
+      "name": "White Christmas",
+      "short_name": "Christmas",
+      "description": "Shasta + Lava Beds + Klamath Basin, Christmas 2026",
+      "url": "./#/trip/shasta-lava-beds-klamath-white-christmas"
+    },
+    {
+      "name": "Winter shortlists",
+      "short_name": "Winter",
+      "description": "Winter trip ideas with conditions and availability notes",
+      "url": "./winter-shortlist.html"
+    }
+  ]
+}
